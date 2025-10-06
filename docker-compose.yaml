@@ -1,0 +1,10 @@
+version: "3.8"
+services:
+  to-do_list:
+    build: .
+    container_name: to-do_list_c2
+    ports:
+      - 4200:4200
+    volumes:
+      - .:/app
+      - /app/node_modules
